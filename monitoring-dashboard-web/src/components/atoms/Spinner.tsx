@@ -1,0 +1,9 @@
+export function Spinner({ className = "h-5 w-5" }: { className?: string }) {
+  return (
+    <div
+      className={`animate-spin rounded-full border-2 border-slate-600 border-t-accent ${className}`}
+      role="status"
+      aria-label="Loading"
+    />
+  );
+}
